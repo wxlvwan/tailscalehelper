@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-13",
+  "version_mac": "1.5",
+  "version_windows": "1.3",
+  "mac_zip": "outputs/Tailscale直连助手_Mac_v1.5.zip",
+  "mac_zip_sha256": "9b6fee9a85f481423ce49a316134940397ef9210d4f3885c591a0d81eab50a97",
+  "windows_zip": "outputs/Tailscale连接助手_Windows_v1.3.zip",
+  "windows_zip_sha256": "466c82859a5da8a1e3921f19c86e8ec610596e2796284d3c6de5a4beec5e3977",
+  "mac_checks_passed": 238,
+  "windows_verify_ps1": "passed",
+  "features": [
+    "soft_window_12s_reentry",
+    "endpoint_fingerprint_soft_restun",
+    "restun_first_packet_burst",
+    "hard_mapping_skip_rebind",
+    "dual_end_pair_hint"
+  ],
+  "rebind_global_limits_unchanged": true,
+  "router_or_proxy_settings_modified": false,
+  "wx_jscn_installed": false,
+  "windows_verify_pass_count": 51,
+  "pair_hint": "mac-v1.5+windows-v1.3",
+  "windows_features_v1_3": [
+    "vpn_ready_gate",
+    "ready_wait_90s",
+    "soft_window_120s_dense_probe",
+    "no_rebind"
+  ]
+}

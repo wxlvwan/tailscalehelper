@@ -1,0 +1,224 @@
+PASS: three valid direct samples
+PASS: latency average
+PASS: relay and seconds conversion
+PASS: nonzero exit never direct success
+PASS: timeout text never direct success
+PASS: partial sample not success
+PASS: mixed route
+PASS: exit zero preferences error
+PASS: IPv6 endpoint validation
+PASS: reject non-IP/invalid port
+PASS: peer relay distinct
+PASS: direct never refreshed
+PASS: relay allows one restun
+PASS: rebind off by default
+PASS: rebind waits for three rounds
+PASS: explicit rebind after three rounds
+PASS: rebind requires consecutive relay rounds
+PASS: endpoint suppresses rebind
+PASS: cooldown suppresses refresh
+PASS: six rounds bounded
+PASS: no reset on peer relay
+PASS: slow direct not reset
+PASS: online readiness
+PASS: offline readiness
+PASS: login required
+PASS: disconnected
+PASS: self-target prevented
+PASS: bad JSON safe stop
+PASS: preferences failure distinct from network error
+PASS: reported GUI startup error classified accurately
+PASS: missing peer
+PASS: session direct makes no mutation
+PASS: offline skips probing and refresh
+PASS: exit-zero preferences failure stops session
+PASS: reported log never mistaken for NAT repair failure
+PASS: relay at most one restun and rebind
+PASS: refresh success not direct success
+PASS: default session only restun
+PASS: recovery rechecked after refresh
+PASS: repaired result distinguished from existing direct
+PASS: check-only never mutates
+PASS: cooldown session never mutates
+PASS: fresh status before rebind protects new endpoint
+PASS: refresh permission error halts
+PASS: nonzero ping exit suppresses refresh
+PASS: timeout suppresses refresh
+PASS: automatic repair enabled by default
+PASS: explicit repair opt-out persists
+PASS: initial repair interval ten minutes
+PASS: repeat failures back off to thirty and sixty minutes
+PASS: confirmed direct resets failure backoff
+PASS: read-only check does not inflate failure count
+PASS: failure backoff capped
+PASS: automatic repair escalates and verifies direct
+PASS: slow direct counts as direct for backoff reset
+PASS: mixed route interrupts relay streak and suppresses rebind
+PASS: unsuccessful automatic repair reported honestly
+PASS: Finder-like environment forces CLI without terminal variables
+PASS: preserve environment values needed for current account
+PASS: override inherited GUI-mode setting
+PASS: subprocess actually receives forced CLI environment
+PASS: Tailscale wrapper forwards forced CLI mode for status
+PASS: repair commands also force CLI mode
+PASS: actual subprocess stdout
+PASS: actual child timeout bounded
+PASS: actual subprocess cancellation
+PASS: runner can restart after cancellation
+PASS: large output no pipe deadlock
+ALL 68 CHECKS PASSED
+PASS: split UTF8 waits for full line
+PASS: stream framing preserves UTF8 and final tail
+PASS: oversized line discarded without poisoning next line
+PASS: fresh environment permits soft repair
+PASS: new environment cannot bypass global restun floor
+PASS: online transition permits bounded soft recovery
+PASS: ordinary repair respects environment cooldown
+PASS: soft repair limited to three per ten minutes across networks
+PASS: rebind global floor survives environment switch
+PASS: rebind capped at twice per hour
+PASS: clock rollback cannot bypass cooldown
+PASS: restart retains global limit
+PASS: stable observation clears failures and retains global repair events
+PASS: incompatible repair disabled only for affected daemon version
+PASS: legacy failure cooldown preserved on migration
+PASS: budget reservation persisted before commands
+PASS: network history bounded
+PASS: fast session preserves existing direct path
+PASS: restun recovery verified by subsequent probes
+PASS: no fixed five-second gap between probe groups
+PASS: initial relay given discovery grace before restun
+PASS: persistent relay bounded to one restun and one rebind
+PASS: rebind waits for sustained relay instead of early reset
+PASS: continuous discovery preserves ninety-second budget and command cap
+PASS: mixed route never reset
+PASS: peer relay preserved and never called direct
+PASS: offline skips all network probes and repairs
+PASS: Finder startup regression remains protected
+PASS: timeout never triggers repair
+PASS: streamed direct samples not committed after command failure
+PASS: exit-zero error text invalidates streamed direct evidence
+PASS: partial relay group cannot justify repair
+PASS: read-only check remains one nonmutating group
+PASS: fresh endpoint suppresses rebind
+PASS: repair failure stops escalation and disables failing version
+PASS: TSMP tests actual tunnel reply
+PASS: failed TSMP neither proves tunnel nor erases direct route evidence
+PASS: transient repair timeout does not disable a whole daemon version
+PASS: stability waits for scheduled fifteen seconds
+PASS: two successful checkpoints cannot claim stable
+PASS: three checkpoints and both tunnel checks confirm observation
+PASS: transient fallback cannot later count as uninterrupted stable window
+PASS: age-based cleanup removes only expired helper logs
+PASS: cleanup preserves unrelated similarly named files
+PASS: cleanup never follows symlinks
+PASS: daily logs rotate at bounded file size
+PASS: capacity cleanup protects bounded active file
+PASS: connection windows distinguish elapsed failures and unknown future
+PASS: first direct time attributed to one online event
+PASS: structured statistics preserve observed path and sample median
+PASS: episode saved as structured local summary
+PASS: export contains diagnostics and excludes symlinks
+PASS: symlink log root refused
+PASS: single instance lock rejects second owner
+PASS: single instance lock released after owner ends
+PASS: network identity stable across callback ordering and salted locally
+PASS: asynchronous coordinator reaches expected state
+PASS: initial direct does not prematurely reset failure budget
+PASS: asynchronous coordinator reaches expected state
+PASS: manual check during observation preserves original checkpoint time
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: stability observation never repairs an already direct path
+PASS: sleep invalidates green state and pending timers
+PASS: stop cancels wake and all deferred observation work
+PASS: asynchronous coordinator reaches expected state
+PASS: offline uses ten-second local status polling without pings
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: network transition censors old episode
+PASS: fresh session proceeds after cancelled old child exits
+PASS: asynchronous coordinator reaches expected state
+PASS: app restart on same network does not create a fake soft-recovery opportunity
+PASS: cooldown periodic check does not repeat a ninety-second fast session
+PASS: asynchronous coordinator reaches expected state
+PASS: known incompatible version stays in short checks instead of repeated fast sessions
+PASS: asynchronous coordinator reaches expected state
+PASS: watch off leaves no hidden stability timers after manual check
+PASS: actual child output reaches callback before command exits
+PASS: oversized actual command output bounded and failed closed
+PASS: stderr on exit-zero command cannot be reported as confirmed direct
+PASS: session budget end retains path evidence and is not a command timeout
+PASS: action reports separate command successes from reserved attempts
+PASS: relayed route can prove tunnel usability without claiming direct
+PASS: failed refresh still consumes a reservation
+PASS: soft WAN opportunity still shows global sixty-second floor
+PASS: displayed ordinary cooldown matches enforced failure backoff
+PASS: disabled action is not represented as a countdown
+PASS: WAN discovery selects physical service gateway and excludes virtual proxy interfaces
+PASS: initial WAN observation establishes baseline without repair
+PASS: single changed WAN sample is insufficient
+PASS: router timeout interrupts candidate confirmation and never signals change
+PASS: two samples too close do not confirm a WAN change
+PASS: two spaced successful observations confirm WAN change once
+PASS: unchanged WAN never repeatedly grants recovery
+PASS: invalid disconnected and loopback WAN values cannot trigger repairs
+PASS: router fetch refuses external hosts and credentials
+PASS: relative router control URL preserves discovered port
+PASS: unsupported router scheme fails closed
+PASS: WAN PPP and IP services parsed without router-model hardcoding
+PASS: namespaced SOAP external address read without login
+PASS: router XML rejects entities and oversized bodies
+PASS: diagnostic counts valid unique egress IPs separately from ports
+PASS: missing counters and failed diagnostics never invent egress information
+PASS: asynchronous coordinator reaches expected state
+PASS: ordinary same-network check retains sixty-minute backoff
+PASS: asynchronous coordinator reaches expected state
+PASS: confirmed WAN change permits soft restun but preserves environment and rebind backoff
+PASS: UI summary exposes real action attempts successes and remaining cooldown
+PASS: WAN callbacks after stop cannot restart probing
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: long observation reaches stable state only after full first minute
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: long observation writes an episode for retention verification
+PASS: five-minute check verifies both path and TSMP
+PASS: asynchronous coordinator reaches expected state
+PASS: later TSMP failure revokes stable green without rebind on direct path
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: asynchronous coordinator reaches expected state
+PASS: fifteen and thirty-minute retention checkpoints persisted
+PASS: all long-term direct observations preserve the existing path
+ALL 154 UPGRADE CHECKS PASSED

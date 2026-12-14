@@ -1,0 +1,9 @@
+﻿{
+  "TargetIP": "100.73.5.118",
+  "TargetLabel": "Mac mini",
+  "MaxRuntimeSeconds": 180,
+  "MaxProbeRounds": 24,
+  "ReadyWaitSeconds": 90,
+  "SoftWindowSeconds": 120,
+  "SoftProbeGapSeconds": 0
+}

@@ -1,0 +1,16 @@
+.DS_Store
+**/.DS_Store
+work/
+Tailscale诊断_*/
+
+# Keep only the latest shipped packages and their release notes under outputs/
+outputs/*
+!outputs/TailscaleMacHelper-v1.5/
+!outputs/TailscaleMacHelper-v1.5/**
+!outputs/TailscaleQuickConnect-v1.3/
+!outputs/TailscaleQuickConnect-v1.3/**
+!outputs/Tailscale直连助手_Mac_v1.5.zip
+!outputs/Tailscale连接助手_Windows_v1.3.zip
+!outputs/Tailscale助手_v1.5升级交付_20261213.md
+!outputs/Tailscale助手_Windows_v1.3升级交付_20261213.md
+!outputs/升级交付校验_v1.5_20261213.json
